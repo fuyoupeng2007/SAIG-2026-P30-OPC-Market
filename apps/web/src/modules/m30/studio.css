@@ -1,0 +1,491 @@
+/* 仅作用于开店工作台 */
+body:has(.studio30) {
+  background:
+    radial-gradient(ellipse at 18% 0, #ffefd98a, transparent 42rem), #faf7f0;
+}
+.mast.mast30 {
+  background: #fffdf8dc;
+  border-color: #eddfcf;
+}
+.mast.mast30 .brand {
+  color: #372a21;
+}
+.mast.mast30 .brand i {
+  background: #bc472f;
+  box-shadow: 0 3px 0 #963b27;
+}
+.mast.mast30 nav a:first-child {
+  color: #285c4c;
+  font-weight: 600;
+}
+.studio30 {
+  --brick: #b9442f;
+  --dim: #6d6157;
+  --tea: #285c4c;
+}
+.studio30 .intro {
+  position: relative;
+  container-type: inline-size;
+}
+.studio30 .intro > h1 {
+  font-size: clamp(28px, 8.25cqw, 52px);
+  margin: 8px 0 11px;
+  letter-spacing: -0.03em;
+}
+.studio30 .cart30 {
+  position: absolute;
+  right: 0;
+  top: -6px;
+  width: 25%;
+  max-width: 145px;
+  pointer-events: none;
+}
+.studio30 .intro em {
+  position: relative;
+  isolation: isolate;
+}
+.studio30 .intro em:after {
+  content: "";
+  position: absolute;
+  inset: auto 21% 1% 0;
+  height: 15%;
+  background: #f9ce89;
+  z-index: -1;
+  transform: rotate(-2deg);
+  border-radius: 70% 20% 65% 35%;
+  opacity: 0.67;
+}
+.studio30 .intro > p {
+  text-wrap: balance;
+  font-size: 15px;
+  line-height: 1.65;
+}
+.studio30 .panel {
+  background: #fffefb;
+  box-shadow:
+    0 12px 35px #78532d0c,
+    0 2px 5px #59351d06;
+  border-color: #e9ddcd;
+  padding: 22px 24px;
+}
+.studio30 .mode {
+  background: #f4f1ea;
+  gap: 3px;
+  border-radius: 13px;
+}
+.studio30 .mode .active {
+  color: #a83b27;
+  box-shadow:
+    0 2px 6px #54321517,
+    0 0 0 1px #eae2d685;
+}
+.studio30 .clock {
+  font-weight: 500;
+  font-size: 15px;
+  letter-spacing: 0.035em;
+}
+.studio30 .editor {
+  border-color: #ddcfba;
+  box-shadow: inset 0 2px 6px #78542206;
+  border-radius: 15px;
+  background: #fdfbf6;
+  padding: 14px 16px;
+}
+.studio30 .editor:focus-within {
+  border-color: #55816a;
+  box-shadow: 0 0 0 3px #2b685415;
+}
+.studio30 .editor textarea {
+  display: block;
+  min-height: 0;
+  height: 6.4em;
+  margin-bottom: 9px;
+  background: transparent;
+  line-height: 1.7;
+  color: #31281e;
+}
+.studio30 .editor textarea::placeholder {
+  color: #82766b;
+  opacity: 1;
+}
+.studio30 .editor button.mic30,
+.studio30 .chatButton30 {
+  background: #245943;
+  color: white;
+}
+.studio30 .editor button.mic30 {
+  border-radius: 30px;
+  box-shadow: 0 3px 7px #20473518;
+  gap: 8px;
+  padding: 11px 18px;
+}
+.studio30 .privacy30 {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: #6c665e;
+  margin: 7px 0 14px;
+}
+.studio30 .demo {
+  gap: 8px;
+  margin: 12px 0;
+}
+.studio30 .demo > span {
+  margin-right: 3px;
+}
+.studio30 .panel .demo button {
+  border-radius: 9px;
+  background: #fffefb;
+  border: 1px solid #e4dacf;
+  color: #4b4238;
+  padding: 7px 12px;
+}
+.studio30 .demo button:nth-of-type(1) svg {
+  color: #c25147;
+}
+.studio30 .demo button:nth-of-type(2) svg {
+  color: #596b91;
+}
+.studio30 .demo button:nth-of-type(3) svg {
+  color: #297259;
+}
+.studio30 .demo button:nth-of-type(4) svg {
+  color: #bd681f;
+}
+.studio30 .panel .demo button:hover {
+  border-color: #bf795e;
+  color: #9b3b29;
+  filter: none;
+  background: #fff8ee;
+}
+.studio30 .checks30 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+.studio30 .checks30 .pass {
+  background: transparent;
+  color: #37614e;
+  gap: 6px;
+  padding: 0;
+}
+.studio30 .checks30 > button {
+  font-size: 12px;
+  padding: 4px 0;
+  background: transparent;
+  color: #79634e;
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 4px;
+}
+.studio30 .checks30 .danger {
+  flex: 1 1 100%;
+}
+.studio30 .checks30:has(.danger) > button {
+  display: none;
+}
+.studio30 .summary30 {
+  background: #f7f4eb;
+  padding: 10px 15px;
+  border-radius: 13px;
+}
+.studio30 .summary30 b {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #3f372e;
+}
+.studio30 .summary30 b svg {
+  color: #976933;
+  flex-shrink: 0;
+}
+.studio30 .summary30 p {
+  margin: 4px 0 2px;
+}
+.studio30 .summary30 button {
+  padding: 5px 0 5px 6px;
+  flex-shrink: 0;
+  font-size: 13px;
+}
+.studio30 .actions {
+  margin-top: 18px;
+}
+.studio30 .actions button:first-child {
+  color: var(--dim);
+  padding-inline: 7px;
+}
+.studio30 .actions .askQuick30 {
+  font-weight: 600;
+  background: #e7f0e9;
+  color: #285341;
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.studio30 .actions .primary,
+.studio30 .dock .primary {
+  background: linear-gradient(120deg, #c94f34, #b43f2d);
+  box-shadow: 0 4px 9px #a640211c;
+}
+.studio30 .actions .primary {
+  font-size: 15px;
+  gap: 9px;
+}
+.studio30 .actions .primary:disabled {
+  background: #ae796b;
+  box-shadow: none;
+}
+.studio30 .preview {
+  background:
+    radial-gradient(#42664b1a 0.95px, transparent 1.1px) 0 0/15px 15px,
+    radial-gradient(ellipse at 40% 34%, #f4f4df, transparent 69%),
+    linear-gradient(140deg, #e1ede0, #d6e4da);
+  border-color: #d4e2d2;
+  padding: 18px 20px 13px;
+}
+.studio30 .previewhead {
+  margin-bottom: 12px;
+  font-size: 14px;
+}
+.studio30 .live {
+  background: #ffffffa1;
+  font-size: 12px;
+  border-radius: 20px;
+  padding: 4px 10px;
+}
+.studio30 .live:before {
+  background: #328255;
+  box-shadow: 0 0 0 3px #42855713;
+}
+.studio30 .pickShop30 {
+  border-color: #cedace;
+  box-shadow: 0 2px 5px #31452a09;
+  background-color: #fffef8;
+  border-radius: 11px;
+  padding: 9px 12px;
+}
+.studio30 .phone {
+  border-color: #302f29;
+  box-shadow:
+    0 23px 32px -14px #233e325c,
+    0 3px 10px #28382016,
+    0 0 0 1px #161e1830;
+}
+.studio30 .phone .shop {
+  background: #fffaf3;
+}
+.studio30 .phone .chatStart30 {
+  background: #ecf3ea;
+  border-color: #d8e5d6;
+}
+.studio30 .phone .dock {
+  box-shadow: 0 -5px 16px #50372908;
+}
+.studio30 .ticket {
+  margin-top: 12px;
+  color: #446352;
+}
+.studio30 .gallery section {
+  border-color: #e8ddd0;
+  box-shadow: 0 4px 16px #5d433108;
+}
+.studio30 .gallery button {
+  min-height: 34px;
+}
+.studio30 .gallery .chatButton30 {
+  font-size: 13px;
+  border-radius: 10px;
+}
+.studio30 .gallery button.shareButton30 {
+  background: #f9eee3;
+  color: #8d3e29;
+}
+@media (min-width: 821px) and (max-height: 820px) {
+  .mast.mast30 > div {
+    height: 62px;
+  }
+  .studio30 .work {
+    padding-top: 20px;
+  }
+  .studio30 .intro > h1 {
+    font-size: min(7.8cqw, 46px);
+    margin: 6px 0 8px;
+  }
+  .studio30 .cart30 {
+    width: 22%;
+  }
+  .studio30 .panel {
+    padding: 16px 20px;
+    margin-top: 14px;
+  }
+  .studio30 .editor {
+    margin-top: 11px;
+    padding: 12px 14px;
+  }
+  .studio30 .editor textarea {
+    height: 5.2em;
+  }
+  .studio30 .checks30,
+  .studio30 .demo {
+    margin: 9px 0;
+  }
+  .studio30 .actions {
+    margin-top: 13px;
+  }
+  .studio30 .preview .phone .shop {
+    height: clamp(405px, 100dvh - 260px, 550px);
+  }
+}
+@container (max-width:505px) {
+  .studio30 .panel {
+    padding: 15px;
+  }
+  .studio30 .intro > p {
+    font-size: 14px;
+  }
+  .studio30 .demo {
+    gap: 6px;
+  }
+  .studio30 .panel .demo button {
+    gap: 4px;
+    padding: 7px 9px;
+  }
+  .studio30 .actions {
+    gap: 7px;
+  }
+  .studio30 .actions .primary {
+    font-size: 14px;
+    padding: 13px 10px;
+    gap: 5px;
+  }
+  .studio30 .actions .askQuick30 {
+    padding: 13px 10px;
+  }
+}
+@container (max-width:405px) {
+  .studio30 .panel {
+    padding: 13px;
+  }
+  .studio30 .cart30 {
+    width: 25%;
+    top: 2px;
+  }
+  .studio30 .clock {
+    font-size: 13px;
+  }
+  .studio30 .mode button {
+    padding: 8px;
+    gap: 4px;
+  }
+  .studio30 .demo {
+    gap: 5px;
+    justify-content: space-between;
+  }
+  .studio30 .panel .demo button {
+    font-size: 12px;
+    padding: 8px 6px;
+  }
+  .studio30 .demo > span {
+    font-size: 12px;
+    margin-right: 0;
+  }
+  .studio30 .summary30 {
+    padding: 10px 11px;
+  }
+  .studio30 .summary30 b {
+    font-size: 13px;
+  }
+  .studio30 .summary30 button {
+    font-size: 12px;
+  }
+  .studio30 .editor {
+    padding: 11px;
+  }
+  .studio30 .editor textarea {
+    height: 7em;
+  }
+  .studio30 .actions button:first-child span {
+    display: none;
+  }
+  .studio30 .actions {
+    margin-top: 12px;
+  }
+  .studio30 .actions .primary {
+    min-width: 135px;
+    gap: 4px;
+  }
+  .studio30 .actions button {
+    font-size: 13px;
+  }
+  .studio30 .checks30 .pass {
+    font-size: 12px;
+    gap: 4px;
+  }
+}
+@container (max-width:345px) {
+  .studio30 .demo button svg,
+  .studio30 .mode button svg,
+  .studio30 .actions .primary svg:first-child {
+    display: none;
+  }
+  .studio30 .actions .primary {
+    min-width: 116px;
+    padding-inline: 5px;
+  }
+  .studio30 .actions .askQuick30 {
+    padding-inline: 7px;
+  }
+  .studio30 .intro > .eyebrow {
+    letter-spacing: 0.05em;
+    gap: 5px;
+    font-size: 11px;
+  }
+  .studio30 .actions button:first-child {
+    padding-inline: 4px;
+  }
+  .studio30 .actions .askQuick30 svg {
+    display: none;
+  }
+  .studio30 .intro > h1 {
+    font-size: 8.4cqw;
+  }
+  .studio30 .cart30 {
+    width: 23%;
+  }
+  .studio30 .checks30 .pass {
+    font-size: 11px;
+  }
+}
+@container (max-width: 315px) {
+  .studio30 .intro > p {
+    font-size: 13px;
+  }
+  .studio30 .privacy30 {
+    font-size: 11px;
+    margin-bottom: 8px;
+  }
+  .studio30 .summary30 p {
+    font-size: 12px;
+  }
+  .studio30 .demo,
+  .studio30 .checks30 {
+    margin: 8px 0;
+  }
+  .studio30 .panel {
+    margin-top: 12px;
+  }
+}
+@media (max-width: 820px) {
+  .studio30 .work {
+    padding-top: 20px;
+  }
+  .studio30 .preview {
+    padding: 15px;
+  }
+  .studio30 .gallery .chatButton30 {
+    font-size: 12px;
+  }
+}

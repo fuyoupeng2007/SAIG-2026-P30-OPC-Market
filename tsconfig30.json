@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "apps/api/src/modules/m30/**/*",
+    "apps/web/src/modules/m30/**/*",
+    "tests/chat30.test.ts",
+    "tests/market30.test.ts",
+    "tests/shop.test.ts",
+    "apps/api/src/server.ts",
+    "vite.config.ts"
+  ]
+}

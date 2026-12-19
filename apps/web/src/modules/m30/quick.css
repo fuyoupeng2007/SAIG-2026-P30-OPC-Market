@@ -1,0 +1,702 @@
+.studio30 .work {
+  align-items: start;
+  padding-top: 28px;
+}
+.studio30 .intro > h1 {
+  font-size: clamp(34px, 4.1vw, 55px);
+}
+.studio30 .preview {
+  position: sticky;
+  top: 16px;
+}
+.studio30 .panel {
+  margin-top: 18px;
+  padding: 21px;
+}
+.studio30 .privacy30,
+.studio30 .summary30 p {
+  font-size: 13px;
+  margin: 8px 0;
+  color: #66584f;
+}
+.studio30 .editor textarea {
+  min-height: 115px;
+  line-height: 1.58;
+}
+.studio30 .editor .mic30,
+.studio30 .editor .stop30 {
+  background: #e5eee6;
+  color: #204f40;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 11px 16px;
+  border-radius: 12px;
+}
+.studio30 .editor .stop30 {
+  background: #a5402c;
+  color: white;
+}
+.dict30 meter {
+  width: 70px;
+}
+.dict30 [role="status"]:not(:empty) {
+  display: block;
+  margin: 7px 0;
+  color: var(--tea);
+  font-size: 13px;
+}
+.studio30 .summary30 {
+  margin-top: 12px;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #faf4e9;
+}
+.summary30 .row {
+  gap: 6px;
+}
+.summary30 .row > span {
+  font-size: 13px;
+  background: white;
+  border: 1px solid #e3dacc;
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+.summary30 button {
+  color: #9b3d2e;
+  padding: 6px;
+  background: none;
+}
+.summary30 small {
+  display: block;
+  margin-top: 7px;
+  color: #725035;
+}
+.studio30 .demo {
+  margin: 10px 0;
+}
+.studio30 .demo button {
+  padding: 6px 10px;
+}
+.studio30 .actions {
+  margin-top: 14px;
+}
+.studio30 .actions > * {
+  flex-wrap: wrap;
+}
+.modal:has(.edit30) {
+  width: min(100%, 660px);
+  background: #fffdf9;
+}
+.edit30 {
+  font-size: 14px;
+}
+.edit30 .editnav30 {
+  position: sticky;
+  top: -21px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: #f6f1e9;
+  border-radius: 12px;
+  padding: 5px;
+  z-index: 2;
+}
+.edit30 .editnav30 button {
+  padding: 10px 4px;
+  font-weight: 600;
+  background: transparent;
+}
+.edit30 .editnav30 button[aria-pressed="true"] {
+  background: white;
+  box-shadow: 0 2px 6px #48372a16;
+  color: var(--brick);
+}
+.edit30 .editnav30 b {
+  color: #ad432c;
+}
+.edit30 label {
+  display: block;
+  font-weight: 600;
+  margin-top: 12px;
+}
+.edit30 label small {
+  font-weight: 400;
+  color: var(--dim);
+}
+.edit30 textarea,
+.edit30 input {
+  display: block;
+  font-weight: 400;
+  background: white;
+  border: 1px solid var(--line);
+  font-size: 15px;
+  min-height: 42px;
+  padding: 9px 11px;
+  margin-top: 5px;
+}
+.edit30 textarea:focus-visible {
+  outline: 2px solid var(--tea) !important;
+}
+.edit30 .pair30 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+.edit30 .tip30,
+.edit30 .check30 {
+  border-radius: 12px;
+  background: #edf3ec;
+  padding: 11px 14px;
+  color: #2a5042;
+  margin: 12px 0;
+}
+.edit30 p {
+  white-space: pre-line;
+  margin: 8px 0;
+}
+.edit30 label button {
+  font-size: 12px;
+  padding: 7px 9px;
+  font-weight: 400;
+}
+.edit30 label .row {
+  margin-top: 6px;
+  gap: 4px;
+}
+.edit30 .check30 > div + div {
+  padding: 6px 0;
+  border-top: 1px solid #d3dfd0;
+}
+.edit30 .check30 input {
+  margin: 0;
+}
+.edit30 .check30 button:not(.primary) {
+  background: white;
+  padding: 8px 10px;
+}
+.edit30 h3 {
+  margin: 18px 0 6px;
+}
+.edit30 .rules30 {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 11px;
+}
+.edit30 .line30 {
+  border-radius: 13px;
+  background: #faf5ed;
+  padding: 14px;
+  margin: 10px 0;
+}
+.edit30 .save30 {
+  position: sticky;
+  bottom: -21px;
+  background: #fffdf9;
+  border-top: 1px solid var(--line);
+  padding: 12px 0 20px;
+  margin-top: 14px;
+  z-index: 1;
+}
+.edit30 .save30 small {
+  display: block;
+  margin-bottom: 9px;
+  color: #913a23;
+  font-size: 13px;
+}
+.edit30 .remove30 {
+  color: var(--brick);
+  margin-top: 18px;
+}
+.edit30 fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+.edit30 form button {
+  white-space: nowrap;
+}
+.modal:has(.thread) .chips {
+  max-height: 160px;
+  overflow-y: auto;
+}
+.modal:has(.thread) .chips button {
+  font-size: 13px;
+}
+@media (max-width: 820px) {
+  .studio30 .preview {
+    position: static;
+  }
+  .studio30 .panel {
+    padding: 13px;
+  }
+  .studio30 .editor {
+    padding: 11px;
+  }
+  .studio30 .controls {
+    flex-wrap: wrap;
+  }
+  .studio30 .actions {
+    flex-wrap: wrap;
+  }
+  .studio30 .actions > * {
+    white-space: nowrap;
+  }
+}
+@media (max-width: 460px) {
+  .edit30 .editnav30 button {
+    font-size: 13px;
+  }
+  .edit30 .pair30 {
+    gap: 7px;
+  }
+  .edit30 .save30 button {
+    font-size: 13px;
+    padding: 11px 8px;
+  }
+  .edit30 .pair30 input {
+    font-size: 14px;
+  }
+  .edit30 .line30 {
+    padding: 10px;
+  }
+  .edit30 .tip30 {
+    font-size: 13px;
+  }
+  .edit30 .save30 {
+    bottom: -18px;
+  }
+  .edit30 .check30 {
+    padding: 10px;
+  }
+  .edit30 .row {
+    gap: 5px;
+  }
+  .modal:has(.edit30) {
+    padding: 16px;
+  }
+  .edit30 .editnav30 {
+    top: -16px;
+  }
+}
+.modal:has(.thread) .chips .more30 {
+  color: var(--tea);
+  background: #e5eee6;
+  font-weight: 600;
+}
+.edit30 .picks30 {
+  margin-top: 6px;
+  gap: 5px;
+}
+.edit30 .picks30 button {
+  font-size: 13px;
+  padding: 7px 9px;
+  background: #f5efe7;
+  color: #57473b;
+}
+.edit30 .picks30 button[aria-pressed="true"] {
+  background: #e2eee4;
+  color: #214d40;
+}
+.agent30 {
+  border: 1px solid #cedecc;
+  background: #ecf2e9;
+  border-radius: 16px;
+  padding: 16px;
+  margin-top: 20px;
+}
+.agent30 b {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  color: #234e41;
+}
+.agent30 .chips {
+  margin: 8px 0 0;
+}
+.agent30 .chips button,
+.knowledge30 {
+  background: white;
+  color: #275647;
+  font-size: 13px;
+}
+.knowledge30 {
+  margin: 4px 6px 0 0;
+}
+.ref30 {
+  color: #225944;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.modal:has(.share30) {
+  width: min(950px, 100%);
+  align-self: center;
+  border-radius: 24px;
+  background: #fffdf9;
+  padding: 24px;
+}
+.share30 {
+  display: grid;
+  grid-template-columns: minmax(275px, 1fr) minmax(250px, 0.92fr);
+  grid-template-rows: auto 1fr;
+  gap: 16px 28px;
+  align-items: start;
+  text-align: left;
+}
+.share30 canvas,
+.empty30 {
+  grid-area: 1/2/3/3;
+  width: min(100%, 50dvh);
+  margin: auto;
+  box-shadow: 0 6px 20px #44291921;
+  border-radius: 8px;
+}
+.share30 .empty30 {
+  aspect-ratio: 108/150;
+  display: grid;
+  place-content: center;
+  background: #f6f0e7;
+  text-align: center;
+  color: #705a48;
+}
+.tabs30 {
+  display: flex;
+  background: #f5efe5;
+  border-radius: 14px;
+  gap: 3px;
+  padding: 5px;
+}
+.tabs30 button {
+  flex: 1;
+  padding: 10px 2px;
+  background: transparent;
+}
+.tabs30 button[aria-pressed="true"] {
+  color: #96402c;
+  background: white;
+  font-weight: bold;
+  box-shadow: 0 1px 4px #47302117;
+}
+.options30 {
+  grid-column: 1;
+  display: grid;
+  gap: 12px;
+  align-content: start;
+  margin: 14px 0;
+}
+.options30 p {
+  color: #67564a;
+  margin: 0;
+  line-height: 1.7;
+  font-size: 14px;
+}
+.options30 p[role="status"] {
+  color: #275647;
+}
+.options30 label {
+  font-size: 14px;
+  color: var(--tea);
+}
+.options30 input,
+.options30 select {
+  font-size: 14px;
+  margin-top: 4px;
+}
+.options30 .row {
+  margin: 0;
+  justify-content: flex-start;
+}
+.options30 .row select {
+  flex: 1;
+  min-width: 0;
+  font-size: 14px;
+}
+.options30 .row button,
+.options30 .row a {
+  padding: 11px;
+  font-size: 14px;
+}
+.url30 {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  border-radius: 10px;
+  background: #edf2eb;
+  padding: 8px;
+}
+.url30 a {
+  flex: 1;
+  display: block;
+  text-align: left;
+  color: #224e3f;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+}
+.url30 button {
+  white-space: nowrap;
+  text-align: center;
+  font-size: 13px;
+  background: white;
+}
+@media (max-width: 710px) {
+  .modal:has(.share30) {
+    border-radius: 20px 20px 0 0;
+    align-self: end;
+    padding: 16px;
+  }
+  .share30 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: stretch;
+  }
+  .share30 canvas,
+  .empty30 {
+    width: min(100%, 42dvh);
+  }
+  .options30 {
+    gap: 9px;
+  }
+  .options30 .row button,
+  .options30 .row a {
+    font-size: 13px;
+    padding: 9px 8px;
+  }
+  .options30 p {
+    font-size: 13px;
+  }
+}
+@media print {
+  .share30,
+  .modal:has(.share30) {
+    display: block;
+    width: 100%;
+    padding: 0;
+    border-radius: 0;
+    max-height: none;
+    overflow: visible;
+  }
+  .share30 canvas {
+    width: auto;
+    height: 92vh;
+    box-shadow: none;
+    max-width: 100%;
+    margin: auto;
+    object-fit: contain;
+  }
+}
+.shareButton30 {
+  width: 100%;
+  margin: 6px 0;
+  background: #e4efe5;
+  color: #245442;
+}
+.shop .chatStart30 {
+  border: 1px solid #cbded1;
+  border-radius: 16px;
+  padding: 14px;
+  background: #ecf3ed;
+  margin: 16px 0;
+}
+.chatStart30 b {
+  font-size: 16px;
+  color: #215143;
+}
+.chatStart30 b small {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: #456657;
+}
+.chatStart30 form {
+  margin-top: 12px;
+  gap: 7px;
+}
+.chatStart30 form input,
+.dialogue30 form input {
+  min-width: 0;
+  flex: 1;
+  font-size: 16px;
+  background: white;
+  border: 1px solid #d8dfd5;
+  padding: 11px 12px;
+  line-height: 1.5;
+}
+.shop .chatStart30 form button {
+  padding: 14px 16px;
+  background: #29604e;
+  white-space: nowrap;
+}
+.modal:has(.dialogue30) {
+  width: min(100%, 590px);
+  background: #fffef9;
+  border-radius: 22px;
+  align-self: center;
+  max-height: 95dvh;
+}
+.dialogue30 .who30 {
+  font-size: 13px;
+  color: #30624f;
+  margin: 0 0 12px;
+  gap: 6px;
+}
+.dialogue30 .who30 span:before {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #468263;
+  border-radius: 100%;
+  margin: 0 6px 1px 0;
+}
+.who30 button {
+  padding: 6px 9px;
+  font-size: 12px;
+  background: #f3f0e7;
+}
+.dialogue30 .thread {
+  height: clamp(190px, 51dvh, 560px);
+  padding: 16px;
+  background: #f6f3ea;
+  overscroll-behavior: contain;
+}
+.dialogue30 .thread p,
+.dialogue30 .visitor {
+  font-size: 16px;
+  line-height: 1.65;
+  padding: 12px 15px;
+  box-shadow: 0 1px 2px #4228140a;
+  max-width: 92%;
+  color: #30281e;
+  border-radius: 4px 16px 16px 16px;
+}
+.dialogue30 .visitor {
+  color: white;
+  background: #285746;
+  border-radius: 16px 4px 16px 16px;
+}
+.dialogue30 .thread small {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #587364;
+}
+.dialogue30 form {
+  margin-top: 12px;
+  gap: 7px;
+}
+.dialogue30 form button.primary {
+  padding: 14px;
+}
+.thinking30 {
+  color: #366a56;
+  font-size: 14px;
+  padding: 7px;
+}
+.dialogue30 .hint30 {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #695949;
+  flex-wrap: wrap;
+}
+.dialogue30 .dict30 button {
+  font-size: 13px;
+  color: #235344;
+  background: #e6f0e6;
+  padding: 8px 10px;
+}
+.dialogue30 .dict30 button.stop30 {
+  background: #923d2a;
+  color: white;
+}
+@media (max-width: 620px) {
+  .modal:has(.dialogue30) {
+    border-radius: 20px 20px 0 0;
+    align-self: end;
+    padding: 16px;
+  }
+  .dialogue30 .thread {
+    height: clamp(120px, calc(90dvh - 232px), 510px);
+    padding: 12px;
+  }
+  .chatStart30 form input {
+    font-size: 14px;
+    padding: 10px 8px;
+  }
+  .shop .chatStart30 form button {
+    padding: 11px;
+  }
+  .dialogue30 .thread p,
+  .dialogue30 .visitor {
+    font-size: 15px;
+  }
+}
+.studio30 .pickShop30 {
+  display: block;
+  max-width: 338px;
+  margin: 0 auto 12px;
+  padding: 7px 12px;
+  border-color: #c1cfc1;
+  background: #fffdf5;
+  color: #294b3e;
+  font-size: 14px;
+}
+.phone .chatStart30 {
+  margin: 10px 0;
+  padding: 10px;
+}
+.phone .chatStart30 form {
+  margin-top: 7px;
+}
+.phone .chatStart30 form input {
+  font-size: 13px;
+  padding: 8px;
+}
+.phone .chatStart30 form button {
+  padding: 10px 12px;
+  font-size: 13px;
+}
+.phone .chatStart30 b {
+  font-size: 14px;
+}
+.studio30 .actions {
+  flex-wrap: wrap;
+}
+.askQuick30,
+.chatButton30,
+.trial30 .back30 {
+  background: #e5efe7;
+  color: #235344;
+  white-space: nowrap;
+}
+.chatButton30 {
+  width: 100%;
+  margin-top: 8px;
+  background: #285846;
+  color: white;
+}
+.trial30 .back30 {
+  margin: 0 0 12px;
+}
+.trial30 .thread {
+  height: clamp(150px, calc(88dvh - 290px), 440px);
+}
+.studio30 .preview .phone .shop {
+  height: clamp(405px, calc(100dvh - 228px), 565px);
+}
+@media (max-width: 820px) {
+  .studio30 .preview .phone .shop {
+    height: 510px;
+  }
+  .studio30 .actions .primary {
+    min-width: 155px;
+  }
+  .studio30 .actions .askQuick30 {
+    padding: 10px;
+  }
+  .edit30 .save30 button {
+    white-space: nowrap;
+  }
+  .trial30 .thread {
+    height: clamp(120px, calc(88dvh - 270px), 420px);
+  }
+}
